@@ -23,24 +23,24 @@
       <section id="latest" class="section active">
         <div class="section-header">
           <h2>Latest Build</h2>
-          <span class="badge">1.1UT15</span>
+          <span class="badge">1.1UT16</span>
         </div>
         
         <div class="card">
           <h3>Play Online</h3>
           <div class="link-group">
-            <a href="files/1_1UT15/WASM/" class="btn btn-primary">Play WASM Here</a>
-            <a href="files/1_1UT15/JS/" class="btn btn-secondary">Play JS Here</a>
+            <a href="files/1_1UT16/WASM/" class="btn btn-primary">Play WASM Here</a>
+            <a href="files/1_1UT16/JS/" class="btn btn-secondary">Play JS Here</a>
           </div>
         </div>
 
         <div class="card">
           <h3>Downloads</h3>
           <div class="link-group">
-            <a href="files/1_1UT15/WASM/Tuff_Client_Offline_WASM.html" download class="btn btn-primary">Download WASM Offline</a>
-            <a href="files/1_1UT15/JS/Tuff_Client_JS.html" download class="btn btn-secondary">Download JS Offline</a>
-            <a href="files/1_1UT15/WASM/WASM.zip" download class="btn btn-secondary">Download WASM Web</a>
-            <a href="files/1_1UT15/JS/JS.zip" download class="btn btn-secondary">Download JS Web</a>
+            <a href="files/1_1UT16/WASM/Tuff_Client_Offline_WASM.html" download class="btn btn-primary">Download WASM Offline</a>
+            <a href="files/1_1UT16/JS/Tuff_Client_JS.html" download class="btn btn-secondary">Download JS Offline</a>
+            <a href="files/1_1UT16/WASM/WASM.zip" download class="btn btn-secondary">Download WASM Web</a>
+            <a href="files/1_1UT16/JS/JS.zip" download class="btn btn-secondary">Download JS Web</a>
           </div>
         </div>
 
@@ -62,21 +62,43 @@
 
         <div class="card notes">
           <h3>Release Notes</h3>
-          <p class="version-info">Version 1.1UT15 - April 30, 2026</p>
+          <p class="version-info">Version 1.1UT16 - January 1, 2027</p>
           <ul>
-            <li>Fixed "Invalid Payload Capacity" error on some servers</li>
-            <li>Fixed loading screen error on JS Web Runtime</li>
-            <li>Made rendering optimizations</li>
-            <li>Implemented ViaBlocks chunk processing queue and integrated with y0 queue</li>
-            <li>Organized and optimized ViaBlocks predictor a bit</li>
-            <li>Fixed most ViaBlocks collisions</li>
-            <li>Fixed some ViaBlocks rendering and selection boxes</li>
-            <li>Fixed version number with "Minecraft Style GUI" enabled</li>
-            <li>Fixed build issues</li>
-            <li>Disabled TabComplete by default until stable</li>
-            <li>Fixed some completion issues with TabComplete</li>
-            <li>Cleaned up Minimap and module code</li>
-            <li>Fixed Tall Seagrass and Lapis Ore with WAILA</li>
+            <li>Reworked armor trims and added a dedicated Trims module. Trim details are now available in tooltips with a configurable style</li>
+            <li>Fixed plugins on WASM by preserving method and property names during minification and added error handling</li>
+            <li>Expanded ViaBlocks and ViaItems support up to 26.3, including additional dripstone and sulfur spike support</li>
+            <li>Improved chat tab completion with a clickable, scrollable menu and fixed chat scrolling</li>
+            <li>Fixed lighting being only full or dark</li>
+            <li>Fixed crossbow spam and spears slowing movement</li>
+            <li>Fixed ViaBlocks chunk updates being overwritten by regular chunk data and chunk queue handling: requeueing and cleanup with Y0</li>
+            <li>Improved HUD positioning with resize handles, screen-relative anchors, settings and disable buttons</li>
+            <li>Restored the toggle for the moving background and added a toggle to enable or disable blur</li>
+            <li>Fixed ViaItems mappings for 1.15, 1.16.2, 1.19, and 1.19.3</li>
+            <li>Updated glowing ore textures and added ViaBlocks support</li>
+            <li>Updated Server Discovery to use the new API Directory</li>
+            <li>Fixed profile-editor buttons intercepting clicks while the skin dropdown is open</li>
+            <li>Fixed singleplayer crashes and re-added the unsupported-singleplayer warning screen</li>
+            <li>Added a ClickGUI shortcut to the PVP Tracker, with support for returning to the ClickGUI</li>
+            <li>Added the Smart Tooltips module to wrap long tooltip lines and position tooltips so they stay on screen</li>
+            <li>Moved Password Hider to its own module and restored Combo Counter and standardized HUD text settings</li>
+            <li>Improved ClickGUI configuration scrolling and dropdowns, parent-screen backgrounds, animations, and keyboard shortcuts</li>
+            <li>Improved color editing with responsive layouts, original-color previews, and apply/discard controls; fixed color and module-preview-color saving</li>
+            <li>Fixed the client brand showing while the player is invisible</li>
+            <li>Fixed the recipe-book button and option sliders not rendering correctly</li>
+            <li>Updated WorldEditCUI selections from `//pos1` and `//pos2` commands</li>
+            <li>Improved consistency of Tuff keybind names, translations, added missing translations, descriptions, modifiers</li>
+            <li>Updated client branding, splash texts, credits, and update checking</li>
+            <li>Fixed freeze/crash when enabled module becomes restricted</li>
+            <li>Added sound hint to the WASM loading screen</li>
+            <li>Fixed water flowing only north/south</li>
+            <li>Fixed crashes when navigating past the last server in the multiplayer list</li>
+            <li>Fixed side rendering for amethyst, redstone ore, and dripstone</li>
+            <li>Fixed WAILA item displays for cave vines and corrected dripstone placement</li>
+            <li>Fixed lag when moving HUD modules by updating every frame</li>
+            <li>Fixed submenu toggles not saving (Teto Mode, Layout, etc)</li>
+            <li>Refactored the color picker and modify-colors screen with improved click handling and Save & Exit / Discard & Exit actions</li>
+            <li>Polished UI and HUD rendering: minimap grid blending, armor HUD slot border, and offhand/armor slots darkening with trimmed armor, buttons darkening when hovering over other elements</li>
+            <li>Enabled Zoom and WAILA by default</li>
           </ul>
         </div>
 
@@ -89,6 +111,10 @@
         
         <div class="card">
           <div class="archive-list">
+            <a href="files/1_1UT15/WASM/" class="archive-item">
+              <span class="version">1.1UT15</span>
+              <span class="type">WASM</span>
+            </a>
             <a href="files/1_1UT14/WASM/" class="archive-item">
               <span class="version">1.1UT14</span>
               <span class="type">WASM</span>
